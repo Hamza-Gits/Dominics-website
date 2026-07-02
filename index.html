@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="The Bake Crave. Fun, detailed 3D printed cookie cutters and stamp sets, made to order in the UK. Custom designs from £25.">
+  <meta name="color-scheme" content="light">
+  <!-- Security: lock down where content may load from. No inline scripts or styles are used. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; object-src 'none'; img-src 'self' data:; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'self'; connect-src 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>The Bake Crave · Cookie cutters with personality</title>
+  <link rel="icon" href="assets/logo.jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ============ ANNOUNCEMENT ============ -->
+  <div class="announcement">
+    Every cutter is 3D printed to order in the UK <span class="heart">♥</span> Custom designs from £25
+  </div>
+
+  <!-- ============ HEADER ============ -->
+  <header class="header">
+    <div class="wrap header-inner">
+      <button class="brand" data-nav="home" aria-label="The Bake Crave home">
+        <img src="assets/logo.jpeg" alt="The Bake Crave logo">
+        <span class="wordmark"><span class="dark">The Bake</span> <span class="rose">Crave</span></span>
+      </button>
+      <nav class="nav" aria-label="Primary">
+        <button class="nav-link" data-nav="shop">Shop cutters</button>
+        <button class="nav-link" data-nav="custom">Custom designs</button>
+        <button class="nav-link" data-nav="about">Our story</button>
+        <button class="nav-link" data-nav="orders">My orders</button>
+      </nav>
+      <button class="basket-btn" data-nav="checkout">
+        Basket
+        <span class="basket-badge" id="cart-count">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="app">
+
+    <!-- ============ HOME ============ -->
+    <div class="page-view" data-page="home" hidden>
+      <!-- Hero -->
+      <section class="wrap hero">
+        <div class="hero-copy">
+          <div><span class="eyebrow">Small-batch · 3D printed · Food-safe</span></div>
+          <h1 class="h1">Cookie cutters with <em class="accent">personality</em>, made just for your bakes</h1>
+          <p class="lead">Fun, detailed cutter and stamp sets designed and 3D printed by one very cookie-obsessed maker. Got an idea we don't stock? We'll design it for you.</p>
+          <div class="cta-row">
+            <button class="btn-primary" data-nav="shop">Shop cutters</button>
+            <button class="btn-outline" data-nav="custom">Design your own for £25</button>
+          </div>
+          <div class="trust-row">
+            <span>♥ Singles from £4</span>
+            <span>♥ Sets of 4 for £13</span>
+            <span>♥ Posted UK-wide</span>
+          </div>
+        </div>
+        <div class="hero-media">
+          <img src="assets/stamped-dough.jpeg" alt="Stamped cookie dough with crisp detail">
+          <div class="hero-caption">Crisp detail, every press <span class="accent">♥</span></div>
+        </div>
+      </section>
+
+      <!-- Featured -->
+      <section class="wrap flow gap-24">
+        <div class="section-head">
+          <h2 class="h2">Baker favourites</h2>
+          <button class="link-btn" data-nav="shop">See the whole shop →</button>
+        </div>
+        <div class="grid grid-products" id="featured-grid"></div>
+      </section>
+
+      <!-- How it's made -->
+      <section class="band">
+        <div class="wrap band-inner">
+          <div class="center-head">
+            <h2 class="h2">From our printer to your oven</h2>
+            <p class="lead lead-narrow">No warehouse, no mass production. Each order is printed fresh, checked by hand and posted with a little note.</p>
+          </div>
+          <div class="grid grid-steps">
+            <div class="step-card bare">
+              <div class="step-num">1</div>
+              <h3>Designed with love</h3>
+              <p>Every shape starts as a sketch, then gets modelled digitally so lines stay crisp, right down to the smile.</p>
+            </div>
+            <div class="step-card bare">
+              <div class="step-num">2</div>
+              <h3>Printed to order</h3>
+              <p>Printed in food-safe PLA, one at a time. Cutter for the outline, stamp for the detail, a matching pair.</p>
+            </div>
+            <div class="step-card bare">
+              <div class="step-num">3</div>
+              <h3>Baked by you</h3>
+              <p>Roll, press, bake, decorate. Tag us in your bakes and we share our favourites with the community.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Reviews -->
+      <section class="wrap flow gap-26 section">
+        <div class="center-head">
+          <h2 class="h2">From the baker community</h2>
+          <p class="lead">Real bakes from real kitchens ♥</p>
+        </div>
+        <div class="grid grid-products">
+          <div class="review-card">
+            <img src="assets/dino-dough.jpeg" alt="Dino stamped cookie dough">
+            <div class="review-body">
+              <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <p>"The stamp detail is unreal. My dino biscuits looked shop-bought. My son refused to eat the last one because it was 'too good'."</p>
+              <div class="review-by">Sophie · birthday bake</div>
+            </div>
+          </div>
+          <div class="review-card">
+            <img src="assets/stamped-dough.jpeg" alt="Stamped cookie dough">
+            <div class="review-body">
+              <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <p>"I run a small cookie business and these hold their edge press after press. Ordered a custom logo cutter next, and the process was so easy."</p>
+              <div class="review-by">Amara · home bakery</div>
+            </div>
+          </div>
+          <div class="review-card">
+            <div class="img-placeholder"><span class="ph-heart">♥</span><span>Customer bake photo coming soon</span></div>
+            <div class="review-body">
+              <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <p>"Came beautifully packaged with a handwritten note. You can tell a real person cares about every order."</p>
+              <div class="review-by">Jess · weekend baker</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Custom CTA band -->
+      <section class="wrap">
+        <div class="cta-band">
+          <div class="flow gap-14">
+            <h2>Dreaming of a cutter that doesn't exist?</h2>
+            <p>Your bakery logo, your dog, your kid's drawing. Send us the idea and we'll design, preview and print it just for you.</p>
+            <div class="cta-row items-center">
+              <button class="btn-band" data-nav="custom">Start a custom design</button>
+              <span class="cta-note">£25 · design + printed cutter</span>
+            </div>
+          </div>
+          <img src="assets/dino-stamps.jpeg" alt="Custom dino cutter and stamp plates">
+        </div>
+      </section>
+    </div>
+
+    <!-- ============ SHOP ============ -->
+    <div class="page-view" data-page="shop" hidden>
+      <div class="wrap page flow gap-24">
+        <div class="flow gap-8">
+          <h1 class="h1 h1-lg">The cutter shop</h1>
+          <p class="lead lead-shop">Singles are £4 to £5, sets of four are £13. Every cutter comes with its matching detail stamp, printed to order, so nothing is ever out of stock.</p>
+        </div>
+        <div class="grid grid-products" id="shop-grid"></div>
+      </div>
+    </div>
+
+    <!-- ============ CUSTOM DESIGNS ============ -->
+    <div class="page-view" data-page="custom" hidden>
+      <div class="wrap page flow gap-40">
+        <div class="two-col">
+          <div class="flow gap-16">
+            <span class="eyebrow">Made-to-order · £25</span>
+            <h1 class="h1 h1-page">Your idea, our printer</h1>
+            <p class="lead lead-lg">Wedding initials, a bakery logo, your cat mid-yawn. If you can describe it (or scribble it on a napkin), we can turn it into a cutter and stamp set that presses perfectly every time.</p>
+            <div class="checklist">
+              <span>✓ Includes the design work, one printed cutter plus detail stamp</span>
+              <span>✓ Digital preview to approve before we print</span>
+              <span>✓ Two free tweaks until it's just right</span>
+            </div>
+          </div>
+          <img class="two-col-media" src="assets/cutter-outlines.jpeg" alt="Custom cutter outlines">
+        </div>
+
+        <div class="grid grid-steps">
+          <div class="step-card">
+            <div class="step-num">1</div>
+            <h3>Tell us your idea</h3>
+            <p>Use the form below: words, photos, sketches, anything. The messier the better, honestly.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">2</div>
+            <h3>Approve the preview</h3>
+            <p>Within a few days you'll get a digital mock-up. We tweak it together until you love it.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">3</div>
+            <h3>Printed &amp; posted</h3>
+            <p>Your one-of-a-kind cutter lands on your doormat, ready for the oven.</p>
+          </div>
+        </div>
+
+        <!-- Contact form -->
+        <div class="form-card">
+          <div class="flow gap-6">
+            <h2 class="h2 h2-sm">Send us your idea</h2>
+            <p class="lead lead-sm">No commitment. We'll reply with a quote and rough preview timing.</p>
+          </div>
+          <form id="custom-form" novalidate>
+            <div class="flow gap-14">
+              <div class="field-grid">
+                <label class="field">Your name
+                  <input id="c-name" type="text" autocomplete="name" placeholder="e.g. Priya" maxlength="80">
+                </label>
+                <label class="field">Email
+                  <input id="c-email" type="email" autocomplete="email" placeholder="you@example.com" maxlength="120">
+                </label>
+              </div>
+              <label class="field">Tell us about your cutter
+                <textarea id="c-idea" rows="5" placeholder="Shape, size, the occasion, any reference photos you'll send..." maxlength="2000"></textarea>
+              </label>
+              <div class="error-banner hidden" id="custom-error">Please add your name, a valid email and a short description.</div>
+              <button class="btn-primary self-start" type="submit">Send my idea ♥</button>
+            </div>
+          </form>
+          <div class="confirm-panel hidden" id="custom-sent">
+            <h3>Idea received, thank you!</h3>
+            <p>We'll get back to you within 2 working days with a quote and preview timing. Keep an eye on your inbox ♥</p>
+            <p class="note-demo">Note: this is a demo form. Your message was not actually sent anywhere. Connecting a real form service is a separate step before launch.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============ ABOUT ============ -->
+    <div class="page-view" data-page="about" hidden>
+      <div class="wrap page flow gap-56">
+        <div class="two-col">
+          <div class="center-x">
+            <div class="maker-placeholder"><span class="ph-heart">♥</span><span>Photo of Dominic (the maker) coming soon</span></div>
+          </div>
+          <div class="flow gap-16">
+            <span class="eyebrow">Meet the maker</span>
+            <h1 class="h1 h1-page">Hi, I'm Dominic <span class="accent">♥</span></h1>
+            <p class="lead story-p">The Bake Crave started at my kitchen table, with one second-hand 3D printer and a family who kept asking for biscuit shapes nobody sold. Word spread, the printer multiplied (slightly), and now those shapes travel to kitchens all over the UK.</p>
+            <p class="lead story-p">Every cutter is still designed, printed, checked and packed by me. If something's not perfect when it arrives, tell me and I'll make it right. That's the whole business plan.</p>
+            <div class="cta-row">
+              <button class="btn-primary btn-sm" data-nav="shop">Shop the range</button>
+              <button class="btn-outline btn-sm" data-nav="custom">Ask for a custom shape</button>
+            </div>
+          </div>
+        </div>
+        <div class="flow gap-20">
+          <div class="center-head">
+            <h2 class="h2">The workbench</h2>
+            <p class="lead">A peek at what's been coming off the printer lately.</p>
+          </div>
+          <div class="workbench-grid">
+            <img src="assets/dino-cutters.jpeg" alt="Dino cutter outlines">
+            <img src="assets/stamp-plates.jpeg" alt="Detail stamp plates">
+            <img src="assets/dino-friends-set.jpeg" alt="Dino cutter and stamp set">
+            <img src="assets/stamped-dough.jpeg" alt="Freshly stamped dough">
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============ CHECKOUT ============ -->
+    <div class="page-view" data-page="checkout" hidden>
+      <div class="wrap page flow gap-26 checkout-max">
+        <h1 class="h1 h1-md">Your basket</h1>
+        <div id="checkout-body"></div>
+      </div>
+    </div>
+
+    <!-- ============ CONFIRMATION ============ -->
+    <div class="page-view" data-page="confirm" hidden>
+      <div class="confirm-wrap" id="confirm-body"></div>
+    </div>
+
+    <!-- ============ ORDERS ============ -->
+    <div class="page-view" data-page="orders" hidden>
+      <div class="wrap page orders-wrap flow gap-24">
+        <div class="flow gap-6">
+          <h1 class="h1 h1-md">My orders</h1>
+          <p class="lead">Receipts for everything you've ordered on this device.</p>
+        </div>
+        <div id="orders-body"></div>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="row">
+            <img src="assets/logo.jpeg" alt="The Bake Crave logo">
+            <span class="name">The Bake Crave</span>
+          </div>
+          <p>Custom cookie cutters and baking accessories, 3D printed to order with food-safe PLA. Made by one baker-nerd, for all of you.</p>
+        </div>
+        <div class="footer-cols">
+          <div class="footer-col">
+            <div class="head">Shop</div>
+            <button class="footer-link" data-nav="shop">All cutters</button>
+            <button class="footer-link" data-nav="custom">Custom designs</button>
+          </div>
+          <div class="footer-col">
+            <div class="head">The Bake Crave</div>
+            <button class="footer-link" data-nav="about">Our story</button>
+            <button class="footer-link" data-nav="orders">My orders</button>
+          </div>
+          <div class="footer-col">
+            <div class="head">Good to know</div>
+            <span>Everything printed to order, always in stock</span>
+            <span>Payments handled securely by PayPal</span>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 The Bake Crave · Hand-finished in the UK</span>
+        <span>Wash cutters by hand in warm (not hot) soapy water ♥</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
